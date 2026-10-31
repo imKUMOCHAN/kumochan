@@ -1,21 +1,20 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>KUMOCHAN ♪</title>
-</head>
-<body style="margin:0;background:#150342;">
-    <audio id="bgm" src="/web-assets/aud/newerlook.mp3" loop autoplay></audio>
-    <script>
-        // This window exists ONLY to play the background loop.
-        // It never navigates, so the audio is never torn down.
-        const a = document.getElementById('bgm');
-        a.volume = 0.2;
-        function tryPlay() { a.play().catch(() => {}); }
-        tryPlay();
-        // If the browser blocks autoplay, start on the first interaction here.
-        window.addEventListener('click', tryPlay, { once: true });
-        window.addEventListener('keydown', tryPlay, { once: true });
-    </script>
-</body>
-</html>
+<section class="window player" aria-label="Music player">
+  <div class="titlebar">
+    <span>♪ now playing</span>
+    <span class="btns" aria-hidden="true"><i></i><i></i><i></i></span>
+  </div>
+  <div class="window-body player-body">
+    <!--<div class="record" id="record" aria-hidden="true"><span class="record-label"></span></div>-->
+    <img class="record" id="record" aria-hidden="true" src="/web-assets/dance-cat.gif">
+    <div class="player-main">
+      <p id="track-title" class="track-title" aria-live="polite">loading…</p>
+      <div class="player-controls">
+        <button type="button" class="btn" id="pl-prev" aria-label="Previous track">⏮</button>
+        <button type="button" class="btn" id="pl-play" aria-label="Play">▶</button>
+        <button type="button" class="btn" id="pl-next" aria-label="Next track">⏭</button>
+        <button type="button" class="btn toggle" id="pl-shuffle" aria-pressed="false" title="Shuffle: random order, no repeats until every track has played">🔀</button>
+        <button type="button" class="btn toggle" id="pl-loop" aria-pressed="false" title="Loop: start the playlist over when it ends">🔁</button>
+      </div>
+    </div>
+  </div>
+</section>

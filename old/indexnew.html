@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KUMOCHAN's web site</title>
+</head>
+<body>
+    <div class="xs-text">
+        <div id="time-date">
+            <script>
+                const options = { weekday: 'long', month: 'long', day: 'numeric' };
+                document.getElementById("time-date").innerHTML = new Date().toLocaleDateString('en-US', options);
+            </script>
+        </div>
+    </div>
+    <div class="top-text">
+        <p>KUMOCHAN</p>
+        <hr>
+    </div>
+</body>
+<style>
+    @font-face {
+        font-family: "Times", "Times New Roman", "Georgia", serif;
+        src: url();
+        text-rendering: optimizeSpeed;
+    }
+
+    body {
+        background-color: white;
+        color: black;
+    }
+
+    .top-text {
+        text-align: center;
+        font-size: 26px;
+    }
+
+    .xs-text p {
+        white-space: pre;
+        display: block;
+        margin: 1em auto;
+        text-align: center;
+        font-size: large;
+        max-width: 800px;
+        max-height: 1000px;
+    }
+
+    .time-date {
+        color: black;
+
+        font-size: x-small;
+        text-align: right;
+    }
+</style>
+</html>

@@ -17,13 +17,13 @@ html,
 body {
   margin: 0;
   padding: 0;
-  cursor: url(assets/cursor.png), auto !important;
+  cursor: url("/itgoesdeeper/assets/cursor.png"), auto !important;
 }
 a {
   color: #c94b4b;
   text-decoration: none;
   font-size: 10px;
-  cursor: url("assets/cursorclick.png");
+  cursor: url("/itgoesdeeper/assets/cursorclick.png");
 }
 a:hover,
 a:active {
@@ -42,7 +42,7 @@ b {
 /* --- page shell --- */
 body {
   background-color: #0b0202;
-  background: url(assets/iseeitnearme.png);
+  background: url(/itgoesdeeper/assets/iseeitnearme.png);
   font-family: verdana, arial, sans-serif, helvetica;
   background-size: 1000px;
 }

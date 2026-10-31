@@ -1,168 +1,44 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HEADER</title><style>
+<!-- Loaded into #header-container by each page. Styling lives in /style.css. -->
+<header class="site-header">
+  <a href="/index.html"><img class="logo" src="/web-assets/favicon.png" alt="KUMOCHAN home"></a>
 
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      padding: 0;
-      font-family: 'Times New Roman', sans-serif;
-      font-size: 29px;
-      letter-spacing: 0px;
-      line-height: 20px;
-    }
-
-    header {
-      position: relative;
-      height: 60px;
-      background-color: #2e0739;
-      display: flex;
-      align-items: center;
-      padding: 0 20px;
-      box-shadow: 0 -9px 18px 9px #370739, 0 2px 18px 13px inset #280d32;
-    }
-
-    header img.logo {
-      position: relative;
-      height: 64px;
-      margin-top: 8px;
-      z-index: 4;
-    }
-
-    nav {
-      margin-left: auto;
-    }
-
-    nav ul {
-      list-style: none;
-      display: flex;
-      margin: 0;
-      padding: 0;
-      z-index: 6;
-    }
-
-    nav li {
-      margin-right: 6px;
-      position: relative;
-    }
-
-    nav a {
-      text-decoration: none;
-      color: #b10000;
-      text-shadow: #000 2px 2px 1px;
-      padding: 7px;
-      display: block;
-      outline: outset #590000 1px;
-      background-color: rgba(36, 0, 0, 0.72);
-    }
-
-    nav a:hover {
-      color: #f00;
-      text-shadow: #ff3636 0 1px 6px;
-      transition: all 32ms ease-out;
-      animation: jiggle 0.9s steps(2) infinite;
-    }
-
-    nav ul ul {
-      display: none;
-      position: absolute;
-      top: 100%;
-      background: #360000;
-      box-shadow: 1px 2px 11px 2px #000, 0 -3px 11px 2px inset #000;
-    }
-
-    nav ul li:hover > ul {
-      display: block;
-    }
-
-    nav ul ul li {
-      width: 188px;
-      font-size: 19px;
-      letter-spacing: -1px;
-      line-height: 4px;
-      float: none;
-      display: list-item;
-      position: relative;
-    }
-
-    @keyframes jiggle {
-      0% {
-        transform: rotate(0deg) translate(-0.5px, -0.5px);
-        letter-spacing: -1.2px;
-      }
-
-      25% {
-        transform: rotate(0.2deg) translate(0.4px, 0.2px);
-        letter-spacing: -1.1px;
-      }
-
-      50% {
-        transform: rotate(-0.1deg) translate(0, 0);
-        letter-spacing: -1.3px;
-      }
-
-      75% {
-        transform: rotate(0.2deg) translate(-1px, -0.5px);
-        letter-spacing: -1.2px;
-      }
-
-      100% {
-        transform: rotate(0.3deg) translate(-0.1px, -0.5px);
-        letter-spacing: -1.3px;
-      }
-    }
-  </style>
-</head>
-
-<body>
-  <header>
-    <a href="/index.html"><img class="logo" src="/web-assets/favicon.png" alt="Logo"></a>
-
-    <nav>
-      <ul>
-        <li>
-          <a>Projects</a>
-          <ul>
-            <li><a href="/itgoesdeeper/index.html">ITGOESDEEPER (arg)</a></li>
-            <li><a href="/wiiroom/index.html">WiiRoom (Nintendo)</a></li>
-          </ul>
-        </li>
-
-        <!--<li><a>Games</a>
-          <ul>
-            <li><a href="../game/house.html">house</a></li>
-            <li><a href="../game/find-brooklyn-guy.html">Find Brooklyn Guy!</a></li>
-          </ul>
-        </li>-->
-
-        <li>
-          <a href="/crew.html">Socials</a>
-          <ul>
-            <li><a href="https://github.com/imKUMOCHAN">GitHub</a></li>
-            <li><a href="https://youtube.com/@imKUMOCHAN">YouTube</a></li>
-            <li><a href="https://discord.gg/4fZBNf44KM">Discord Community</a></li>
+  <nav class="site-nav" aria-label="Main">
+    <ul class="nav-list">
+      <li class="has-menu">
+        <button type="button" class="nav-link nav-trigger" aria-expanded="false">Projects</button>
+        <ul class="submenu">
+          <li><a class="nav-link" href="/itgoesdeeper/index.html">ITGOESDEEPER (arg)</a></li>
+          <li><a class="nav-link" href="/wiiroom/index.html">WiiRoom (Nintendo)</a></li>
         </ul>
-        </li>
+      </li>
 
-        <!--<li>
-          <a href="/theill.html">Characters</a>
-          <ul>
-            <li><a href="assets/characters/theman/theman.html">THEMAN</a></li>
-            <li><a href="assets/characters/meatball/meatball.html">a fucking meatball ?</a></li>
-          </ul>
-        </li>-->
+      <!--<li class="has-menu">
+        <button type="button" class="nav-link nav-trigger" aria-expanded="false">Games</button>
+        <ul class="submenu">
+          <li><a class="nav-link" href="../game/house.html">house</a></li>
+          <li><a class="nav-link" href="../game/find-brooklyn-guy.html">Find Brooklyn Guy!</a></li>
+        </ul>
+      </li>-->
 
-        <li><a href="/news.html">News</a></li>
-        <li><a href="/credits.html">Credits</a></li>
-      </ul>
-    </nav>
-  </header>
-</body>
+      <li class="has-menu">
+        <a class="nav-link" href="/crew.html">Socials</a>
+        <ul class="submenu">
+          <li><a class="nav-link" href="https://github.com/imKUMOCHAN">GitHub</a></li>
+          <li><a class="nav-link" href="https://youtube.com/@imKUMOCHAN">YouTube</a></li>
+          <li><a class="nav-link" href="https://discord.gg/4fZBNf44KM">Discord Community</a></li>
+        </ul>
+      </li>
 
-</html>
+      <!--<li class="has-menu">
+        <a class="nav-link" href="/theill.html">Characters</a>
+        <ul class="submenu">
+          <li><a class="nav-link" href="assets/characters/theman/theman.html">THEMAN</a></li>
+          <li><a class="nav-link" href="assets/characters/meatball/meatball.html">a fucking meatball ?</a></li>
+        </ul>
+      </li>-->
+
+      <li><a class="nav-link" href="/news.html">News</a></li>
+      <li><a class="nav-link" href="/credits.html">Credits</a></li>
+    </ul>
+  </nav>
+</header>
