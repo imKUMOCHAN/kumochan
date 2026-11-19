@@ -12,34 +12,6 @@
    --shadow   headline drop shadow (pick a color that stands out from --surface and --text)
 */
 
-/* Confetti stuff (birthday) */
-
-#confetti-container {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 80%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  height: 100vh;
-}
-
-.confetti {
-  position: absolute;
-  top: 0;
-  font-size: 1rem;
-  animation: confetti-fall linear 5s infinite;
-}
-@keyframes confetti-fall {
-  0% {
-    transform: translateY(-100%) rotate(0);
-  }
-  100% {
-    transform: translateY(100vh) rotate(180deg);
-  }
-}
-
 /* ---------- themes ---------- */
 
 /* the [data-preview] selectors let each swatch button wear its own theme */

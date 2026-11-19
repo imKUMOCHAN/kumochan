@@ -13,7 +13,7 @@
 
     <!-- Apply the saved theme before the page paints (renders), so there's no flash :3 -->
     <script>
-        try { document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'day'); }
+        try { document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'christmas'); }
         catch (e) { document.documentElement.setAttribute('data-theme', 'day'); }
     </script>
     <script src="/script.js" defer></script>
@@ -21,7 +21,6 @@
 <body>
     <div id="header-container"></div>
     <div id="player"></div>
-    <div id="confetti-container"></div>
 
     <!-- BODY -->
     <main class="page">
@@ -39,17 +38,17 @@
                     <path class="mouth" d="M90 77 q5 7 10 0 q5 7 10 0"/>
                 </svg>
                 <h1 id="site-title">KUMOCHAN</h1>
-                <p class="greeting">Happy Spoopy month, みんな！ &lt;3<br>I love you all !! :3</p>
+                <p class="greeting">Merry Christmas (to those who celebrate it <3), みんな！ &lt;3<br>I love you all !! :3</p>
             </div>
         </section>
 
         <div class="ticker" aria-hidden="true">
             <div class="ticker-track">
                 <div class="ticker-group">
-                    <span>✦ Happy Spoopy month</span><span>✦ みんな</span><span>✦ I love you all</span><span>✦ :3</span>
+                    <span>✦ Merry Christmas (to those who celebrate it <3)</span><span>✦ みんな</span><span>✦ I love you all</span><span>✦ :3</span>
                 </div>
                 <div class="ticker-group" aria-hidden="true">
-                    <span>✦ Happy Spoopy month</span><span>✦ みんな</span><span>✦ I love you all</span><span>✦ :3</span>
+                    <span>✦ Merry Christmas (to those who celebrate it <3)</span><span>✦ みんな</span><span>✦ I love you all</span><span>✦ :3</span>
                 </div>
             </div>
         </div>
@@ -60,9 +59,9 @@
             </div>
             <div class="window-body">
                 <p>Hi, guys. My name is KUMOCHAN (or sarah).</p>
-                <p>I am 16 (im writing this at midnight on my birthday :P</p>
+                <p>I am 16</p>
                 <p>I'm a computer scientist, and self proclaimed nerd.</p>
-                <p>I was born on November 1st 2010, and my social birth number is 011110 (fitting for computer nerd, right ?)</p>
+                <p>I was born on November 1st 2010.</p>
             </div>
         </section>
 
