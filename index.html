@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KUMOCHAN's Website - Overhaul</title>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="header-container"></div>
+    <div class="container">
+        <div id="sidebar-container"></div>
+        <p class="center">
+            Hello and welcome to my website.
+            My name is KUMOCHAN, and I'm a 16 year old developer.
+            And this is my silly little website :P
+        </p>
+    </div>
+    <div id="footer-container"></div>
+</body>
+<script>
+    function toggleTheme() {
+    // Select the <link> element
+    let theme = document.getElementById('theme');
+
+    // Toggle between light.css and dark.css
+    if (theme.getAttribute('href') == 'light.css') {
+        theme.setAttribute('href', 'dark.css');
+    } else {
+        theme.setAttribute('href', 'light.css');
+    }
+}
+</script>
+</html>
